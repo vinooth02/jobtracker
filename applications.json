@@ -1,0 +1,29 @@
+[
+    {
+        "id": "A002",
+        "company": "tcs",
+        "role": "python intern",
+        "date_applied": "2026-08-19",
+        "stage": "Interview",
+        "follow_up_date": "",
+        "outcome": "Pending"
+    },
+    {
+        "id": "A003",
+        "company": "infoysis",
+        "role": "java intern",
+        "date_applied": "2026-08-20",
+        "stage": "Applied",
+        "follow_up_date": "",
+        "outcome": "Pending"
+    },
+    {
+        "id": "A004",
+        "company": "IBM",
+        "role": "ML intern",
+        "date_applied": "2026-08-22",
+        "stage": "Applied",
+        "follow_up_date": "",
+        "outcome": "Pending"
+    }
+]
